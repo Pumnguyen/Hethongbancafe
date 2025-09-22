@@ -1,0 +1,212 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Hethongbancafe\\Hethongbancafe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|g:\\hethongbancafe\\hethongbancafe\\hethongbancafe\\cafemanagement.ui\\productmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|solutionrelative:hethongbancafe\\cafemanagement.ui\\productmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|g:\\hethongbancafe\\hethongbancafe\\hethongbancafe\\cafemanagement.ui\\productmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|solutionrelative:hethongbancafe\\cafemanagement.ui\\productmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|g:\\hethongbancafe\\hethongbancafe\\hethongbancafe\\cafemanagement.ui\\productmanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|solutionrelative:hethongbancafe\\cafemanagement.ui\\productmanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|g:\\hethongbancafe\\hethongbancafe\\hethongbancafe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|solutionrelative:hethongbancafe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|g:\\hethongbancafe\\hethongbancafe\\hethongbancafe\\cafemanagement.models\\stockin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|solutionrelative:hethongbancafe\\cafemanagement.models\\stockin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|g:\\hethongbancafe\\hethongbancafe\\hethongbancafe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|solutionrelative:hethongbancafe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|g:\\hethongbancafe\\hethongbancafe\\hethongbancafe\\cafemanagement.dal\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E7B9C-478B-4C6A-AA2E-2A84D855BECD}|Hethongbancafe\\Hethongbancafe.csproj|solutionrelative:hethongbancafe\\cafemanagement.dal\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 275,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{08a1bf1d-7967-4afc-8253-1790862ab8c9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StockIn.cs",
+              "DocumentMoniker": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\CafeManagement.Models\\StockIn.cs",
+              "RelativeDocumentMoniker": "Hethongbancafe\\CafeManagement.Models\\StockIn.cs",
+              "ToolTip": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\CafeManagement.Models\\StockIn.cs",
+              "RelativeToolTip": "Hethongbancafe\\CafeManagement.Models\\StockIn.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwDUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:17:54.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductManagementForm.cs",
+              "DocumentMoniker": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.cs",
+              "RelativeDocumentMoniker": "Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.cs",
+              "ToolTip": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.cs",
+              "RelativeToolTip": "Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:09:19.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductDAL.cs",
+              "DocumentMoniker": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\CafeManagement.DAL\\ProductDAL.cs",
+              "RelativeDocumentMoniker": "Hethongbancafe\\CafeManagement.DAL\\ProductDAL.cs",
+              "ToolTip": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\CafeManagement.DAL\\ProductDAL.cs",
+              "RelativeToolTip": "Hethongbancafe\\CafeManagement.DAL\\ProductDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T14:46:28.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\Form1.cs",
+              "RelativeDocumentMoniker": "Hethongbancafe\\Form1.cs",
+              "ToolTip": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\Form1.cs",
+              "RelativeToolTip": "Hethongbancafe\\Form1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T12:50:05.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductManagementForm.cs [Design]",
+              "DocumentMoniker": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.cs",
+              "RelativeDocumentMoniker": "Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.cs",
+              "ToolTip": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.cs [Design]",
+              "RelativeToolTip": "Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:06:31.015Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductManagementForm.Designer.cs",
+              "DocumentMoniker": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.Designer.cs",
+              "RelativeDocumentMoniker": "Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.Designer.cs",
+              "ToolTip": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.Designer.cs",
+              "RelativeToolTip": "Hethongbancafe\\CafeManagement.UI\\ProductManagementForm.Designer.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAnwDkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:36:56.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\Program.cs",
+              "RelativeDocumentMoniker": "Hethongbancafe\\Program.cs",
+              "ToolTip": "G:\\Hethongbancafe\\Hethongbancafe\\Hethongbancafe\\Program.cs",
+              "RelativeToolTip": "Hethongbancafe\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:13:06.438Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 88,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
